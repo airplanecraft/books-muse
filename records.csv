@@ -1,0 +1,8 @@
+case,source,local_day,local_time,record
+R17,Sender,Friday,16:12,Invitation to Rowan sent with the time from A
+R17,Mailbox,Friday,16:14,Invitation accepted by Rowan’s mailbox
+R17,Rowan,Friday,16:40,Rowan reports reading the invitation
+W7,Desk plan,Saturday,19:00,Deadline for the weekly brief
+W7,Start card,Saturday,18:55,Preparation started
+W7,Desk receipt,Saturday,19:00,Brief arrived at the desk
+W7,Delivered copy,Saturday,19:00,Copy credits notice A

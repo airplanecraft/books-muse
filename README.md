@@ -15,6 +15,7 @@ Copy the four headings from [worksheet.csv](worksheet.csv) onto paper, or open a
 | Chapters | Material | Question |
 |---|---|---|
 | 1–5 | [Blank worksheet](worksheet.csv) | Which claim could another person verify? |
+| 2, 6, 9 | [Event records](records.csv) | Which statements concern an invitation and which concern a brief? |
 | 6, 11 | [Exhibition notices](exhibition.csv) | Which earlier fact does each update change? |
 | 7–10 | [Usage summaries](usage.csv) | How much of the total is still unclassified? |
 | 11 | [Independent review](review.md) | Can you present a decision while preserving uncertainty? |
