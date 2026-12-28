@@ -1,0 +1,4 @@
+sequence,notice,subject,statement
+1,A,Exhibition,Saturday at 2 pm local time
+2,B,Exhibition,Sunday at 3 pm local time replaces the time in A
+3,C,Procurement,Cancel procurement only
